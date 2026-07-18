@@ -1,0 +1,44 @@
+:root {
+  --bg-dark: #05050a;
+  --bg-card: rgba(10, 10, 25, 0.7);
+  --neon-blue: #00e5ff;
+  --neon-purple: #8a2be2;
+  --text-main: #f0f4f8;
+  --text-muted: #8fa0b5;
+  --border-glass: rgba(0, 229, 255, 0.15);
+  --font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: var(--font-family);
+  overflow-x: hidden;
+  position: relative;
+}
+
+body::-webkit-scrollbar {
+  width: 8px;
+}
+
+body::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+
+body::-webkit-scrollbar-thumb {
+  background: linear-gradient(var(--neon-purple), var(--neon-blue));
+  border-radius: 4px;
+}
+
+/* Custom Selection Highlight */
+::selection {
+  background: rgba(0, 229, 255, 0.3);
+  color: #fff;
+}
